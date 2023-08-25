@@ -6,4 +6,3 @@ Virtual Care - Revolucionando o acesso a cuidados médicos, facilitando e aprimo
 <ul></ul>
     <li>Carlos Eduardo Rodrigues Pita</li>
     <li>João Victor de Oliveira</li>
-<a href="https://github.com/carlosedu757/virtual-care-aps/wiki/Apresenta%C3%A7%C3%A3o">* João Victor de Oliveira</a>
