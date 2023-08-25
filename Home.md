@@ -4,5 +4,5 @@ Virtual Care - Revolucionando o acesso a cuidados médicos, facilitando e aprimo
 <h1>Tabela de conteúdo</h1>
 <h1>Equipe</h1>
 <ul></ul>
-    <li>Carlos Eduardo Rodrigues Pita<li>
-* João Victor de Oliveira
+    <li>Carlos Eduardo Rodrigues Pita</li>
+    <li>João Victor de Oliveira</li>
