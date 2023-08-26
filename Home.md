@@ -4,6 +4,7 @@ Virtual Care - Revolucionando o acesso a cuidados médicos, facilitando e aprimo
 <h1>Tabela de conteúdo</h1>
 <ul>
     <li>1° iteração</li>
+        <br>
         <ul>
             <li><a href="https://github.com/carlosedu757/virtual-care-aps/wiki/Visão-de-Negócio">Visão de Negócio</a></li>
             <li><a href="https://github.com/carlosedu757/virtual-care-aps/wiki/Glossário">Glossário</a></li>
@@ -16,15 +17,16 @@ Virtual Care - Revolucionando o acesso a cuidados médicos, facilitando e aprimo
 </ul>
 
 <br>
-<li>2° iteração</li>
-    <ul>
-    <li><a href="https://github.com/carlosedu757/virtual-care-aps/wiki/Diagrama-de-Classes">Diagrama de Classes</a></li>
-    <li><a href="https://github.com/carlosedu757/virtual-care-aps/wiki/Diagrama-de-Pacotes">Diagrama de Pacotes</a></li>
-    <li><a href="https://github.com/carlosedu757/virtual-care-aps/wiki/Diagrama-de-Atividade">Diagrama de Atividade</a></li>
-    <li><a href="https://github.com/carlosedu757/virtual-care-aps/wiki/Diagrama-de-Máquina-de-Estado">Diagrama de Máquina de Estado</a></li>
-    <li><a href="https://github.com/carlosedu757/virtual-care-aps/wiki/Código">Código</a></li>
-    <li><a href="https://github.com/carlosedu757/virtual-care-aps/wiki/Testes">Testes</a></li>
-    </ul>
+    <li>2° iteração</li>
+        <br>
+        <ul>
+            <li><a href="https://github.com/carlosedu757/virtual-care-aps/wiki/Diagrama-de-Classes">Diagrama de Classes</a></li>
+            <li><a href="https://github.com/carlosedu757/virtual-care-aps/wiki/Diagrama-de-Pacotes">Diagrama de Pacotes</a></li>
+            <li><a href="https://github.com/carlosedu757/virtual-care-aps/wiki/Diagrama-de-Atividade">Diagrama de Atividade</a></li>
+            <li><a href="https://github.com/carlosedu757/virtual-care-aps/wiki/Diagrama-de-Máquina-de-Estado">Diagrama de Máquina de Estado</a></li>
+            <li><a href="https://github.com/carlosedu757/virtual-care-aps/wiki/Código">Código</a></li>
+            <li><a href="https://github.com/carlosedu757/virtual-care-aps/wiki/Testes">Testes</a></li>
+        </ul>
 </ul>
 
 
