@@ -4,6 +4,10 @@ Virtual Care - Revolucionando o acesso a cuidados médicos, facilitando e aprimo
 <h1>Tabela de conteúdo</h1>
 <ul>
     <li>1° iteração</li>
+    <ul>
+        <li><a href="https://github.com/carlosedu757/virtual-care-aps/wiki/Visão-de-Negócio-do-Projeto">Visão de Negócios do Projeto></a></li>
+    </ul>
+
     <li>2° iteração</li>
 
 </ul>
