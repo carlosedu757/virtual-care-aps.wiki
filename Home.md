@@ -2,6 +2,11 @@ Virtual Care - Revolucionando o acesso a cuidados médicos, facilitando e aprimo
 
 <img src="https://github.com/carlosedu757/virtual-care-aps/blob/main/Group%201.png">
 <h1>Tabela de conteúdo</h1>
+<ul>
+    <li>1° iteração</li>
+    <li>2° iteração</li>
+
+</ul>
 <h1>Equipe</h1>
 <ul>
     <li>Carlos Eduardo Rodrigues Pita</li>
