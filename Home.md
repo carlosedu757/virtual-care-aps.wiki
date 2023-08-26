@@ -15,16 +15,19 @@ Virtual Care - Revolucionando o acesso a cuidados médicos, facilitando e aprimo
             <li><a href="https://github.com/carlosedu757/virtual-care-aps/wiki/Diagramas-de-Interação">Diagramas de Interação</a></li>
 </ul>
 
+
 <li>2° iteração</li>
     <ul>
-    <li><a href="https://github.com/carlosedu757/virtual-care-aps/wiki/Visão-de-Negócio">Diagrama de Classes</a></li>
-    <li><a href="https://github.com/carlosedu757/virtual-care-aps/wiki/Visão-de-Negócio">Visão de Negócio</a></li>
-    <li><a href="https://github.com/carlosedu757/virtual-care-aps/wiki/Visão-de-Negócio">Visão de Negócio</a></li>
-    <li><a href="https://github.com/carlosedu757/virtual-care-aps/wiki/Visão-de-Negócio">Visão de Negócio</a></li>
-    <li><a href="https://github.com/carlosedu757/virtual-care-aps/wiki/Visão-de-Negócio">Visão de Negócio</a></li>
-    <li><a href="https://github.com/carlosedu757/virtual-care-aps/wiki/Visão-de-Negócio">Visão de Negócio</a></li>
+    <li><a href="https://github.com/carlosedu757/virtual-care-aps/wiki/Diagrama-de-Classes">Diagrama de Classes</a></li>
+    <li><a href="https://github.com/carlosedu757/virtual-care-aps/wiki/Diagrama-de-Pacotes">Diagrama de Pacotes</a></li>
+    <li><a href="https://github.com/carlosedu757/virtual-care-aps/wiki/Diagrama-de-Atividade">Diagrama de Atividade</a></li>
+    <li><a href="https://github.com/carlosedu757/virtual-care-aps/wiki/Diagrama-de-Máquina-de-Estado">Diagrama de Máquina de Estado</a></li>
+    <li><a href="https://github.com/carlosedu757/virtual-care-aps/wiki/Código">Código</a></li>
+    <li><a href="https://github.com/carlosedu757/virtual-care-aps/wiki/Testes">Testes</a></li>
     </ul>
 </ul>
+
+
          
 <h1>Equipe</h1>
 <ul>
