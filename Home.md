@@ -13,10 +13,10 @@ Virtual Care - Revolucionando o acesso a cuidados médicos, facilitando e aprimo
             <li><a href="https://github.com/carlosedu757/virtual-care-aps/wiki/Casos-de-Uso">Casos de Uso</a></li>
             <li><a href="https://github.com/carlosedu757/virtual-care-aps/wiki/Modelo-de-Domínio-e-Diagramas-de-Sequências">Modelo de Domínio e Diagramas de Sequências</a></li>
             <li><a href="https://github.com/carlosedu757/virtual-care-aps/wiki/Diagramas-de-Interação">Diagramas de Interação</a></li>
-         
-2° iteração</li>
-
 </ul>
+<li>2° iteração</li>
+</ul>
+         
 <h1>Equipe</h1>
 <ul>
     <li>Carlos Eduardo Rodrigues Pita</li>
