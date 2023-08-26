@@ -14,9 +14,7 @@ Virtual Care - Revolucionando o acesso a cuidados médicos, facilitando e aprimo
             <li><a href="https://github.com/carlosedu757/virtual-care-aps/wiki/Modelo-de-Domínio-e-Diagramas-de-Sequências">Modelo de Domínio e Diagramas de Sequências</a></li>
             <li><a href="https://github.com/carlosedu757/virtual-care-aps/wiki/Diagramas-de-Interação">Diagramas de Interação</a></li>
          
-<li>2° iteração</li>
-
-</ul>
+2° iteração</li>
 
 </ul>
 <h1>Equipe</h1>
