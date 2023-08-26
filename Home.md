@@ -14,7 +14,16 @@ Virtual Care - Revolucionando o acesso a cuidados médicos, facilitando e aprimo
             <li><a href="https://github.com/carlosedu757/virtual-care-aps/wiki/Modelo-de-Domínio-e-Diagramas-de-Sequências">Modelo de Domínio e Diagramas de Sequências</a></li>
             <li><a href="https://github.com/carlosedu757/virtual-care-aps/wiki/Diagramas-de-Interação">Diagramas de Interação</a></li>
 </ul>
+
 <li>2° iteração</li>
+    <ul>
+    <li><a href="https://github.com/carlosedu757/virtual-care-aps/wiki/Visão-de-Negócio">Diagrama de Classes</a></li>
+    <li><a href="https://github.com/carlosedu757/virtual-care-aps/wiki/Visão-de-Negócio">Visão de Negócio</a></li>
+    <li><a href="https://github.com/carlosedu757/virtual-care-aps/wiki/Visão-de-Negócio">Visão de Negócio</a></li>
+    <li><a href="https://github.com/carlosedu757/virtual-care-aps/wiki/Visão-de-Negócio">Visão de Negócio</a></li>
+    <li><a href="https://github.com/carlosedu757/virtual-care-aps/wiki/Visão-de-Negócio">Visão de Negócio</a></li>
+    <li><a href="https://github.com/carlosedu757/virtual-care-aps/wiki/Visão-de-Negócio">Visão de Negócio</a></li>
+    </ul>
 </ul>
          
 <h1>Equipe</h1>
