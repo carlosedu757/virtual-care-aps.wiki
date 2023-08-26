@@ -1,6 +1,6 @@
 Virtual Care - Revolucionando o acesso a cuidados médicos, facilitando e aprimorando o acesso a consultas médicas através da plataforma online.
 
-<img src="https://github.com/carlosedu757/virtual-care-aps/blob/main/Group%201.png">
+<img src="images/virtual_careimg.png">
 <h1>Tabela de conteúdo</h1>
 <ul>
     <li>1° iteração</li>
