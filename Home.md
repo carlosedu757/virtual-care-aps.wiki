@@ -19,7 +19,7 @@ Virtual Care - Revolucionando o acesso a cuidados médicos, facilitando e aprimo
             <li><a href="https://github.com/carlosedu757/virtual-care-aps/wiki/Modelo-de-Domínio">Modelo de Domínio</a></li>
             <li><a href="https://github.com/carlosedu757/virtual-care-aps/wiki/Diagramas-de-Sequência">Diagramas de Sequência</a></li>
             <li><a href="https://github.com/carlosedu757/virtual-care-aps/wiki/Contratos-de-Operação">Contratos de Operação</a></li>
-            <li><a href="https://github.com/carlosedu757/virtual-care-aps/wiki/Diagramas-de-Comunicação">Diagramas de Comunicação</a></li>
+            <li><a href="https://github.com/carlosedu757/virtual-care-aps/wiki/Diagramas-de-Comunicação">Diagramas de Comunicação</a></li></ul>
         </ul>
 <ul>    
 <li>2° iteração</li>
