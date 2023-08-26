@@ -22,10 +22,9 @@ Virtual Care - Revolucionando o acesso a cuidados médicos, facilitando e aprimo
             <li><a href="https://github.com/carlosedu757/virtual-care-aps/wiki/Diagramas-de-Comunicação">Diagramas de Comunicação</a></li>
         </ul>
 <ul>    
-    <li>2° iteração</li>
-        <ul>
-            <li>teste</li>
-        </ul>
+<li>2° iteração</li>
+
+</ul>
 
 </ul>
 <h1>Equipe</h1>
