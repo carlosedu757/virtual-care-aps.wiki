@@ -15,7 +15,7 @@ Virtual Care - Revolucionando o acesso a cuidados médicos, facilitando e aprimo
             <li><a href="https://github.com/carlosedu757/virtual-care-aps/wiki/Diagramas-de-Interação">Diagramas de Interação</a></li>
 </ul>
 
-
+<br>
 <li>2° iteração</li>
     <ul>
     <li><a href="https://github.com/carlosedu757/virtual-care-aps/wiki/Diagrama-de-Classes">Diagrama de Classes</a></li>
@@ -31,6 +31,6 @@ Virtual Care - Revolucionando o acesso a cuidados médicos, facilitando e aprimo
          
 <h1>Equipe</h1>
 <ul>
-    <li>Carlos Eduardo Rodrigues Pita</li>
-    <li>João Victor de Oliveira</li>
+    <li>Carlos Eduardo Rodrigues Pita ()</li>
+    <li>João Victor de Oliveira Rodrigues(509975)</li>
 </ul>
