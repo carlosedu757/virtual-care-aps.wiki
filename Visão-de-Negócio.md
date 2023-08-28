@@ -11,8 +11,14 @@ Nossa visão de negócio é simples, porém ambiciosa: revolucionar a maneira co
 <br>
 <br>Serviços oferecidos:
 <li>Consulta Médica Geral</li>
-<li>Consulta Médica Geral</li>
-<li>Consulta Médica Geral</li>
-<li>Consulta Médica Geral</li>
+<li>Especialidades Médicas</li>
+<li>Segunda Opinião Médica:</li>
+<li>Psicoterapia Online</li>
+<li>Avaliações de Bem-Estar</li>
+<li>Prescrições Médicas</li>
+<li>Exames Laboratoriais e Imagem</li>
+<li>Programas de Saúde Personalizados</li>
+<li>Educação em Saúde</li>
+<li>Especialidades Médicas</li>
 <ul>
 </ul>
