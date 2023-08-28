@@ -17,6 +17,7 @@ Nosso serviço é dedicado a você, que valoriza sua saúde e busca conveniênci
 <h1>Usuário</h1>
 Os usuários desse sistema são pessoas que buscam acesso conveniente a serviços de consultas médicas online e telemedicina. Isso inclui, mas não se limita a: 
 <ul>
+    <br>
     <li>Indivíduos Ocupados</li>
     <li>Pessoas com Mobilidade Limitada</li>
     <li>Cuidadores</li>
