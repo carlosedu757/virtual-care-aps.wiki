@@ -8,7 +8,7 @@ Nossa visão de negócio é simples, porém ambiciosa: revolucionar a maneira co
     <li>Qualidade: Acreditamos que a conveniência não deve comprometer a qualidade dos cuidados. Nossa equipe de profissionais médicos está comprometida em fornecer consultas detalhadas e orientações precisas para atender às necessidades de cada paciente</li>
     <li>Inovação: A evolução da saúde não pode ocorrer sem inovação contínua. Estamos constantemente aprimorando nossa plataforma para atender às necessidades em constante mudança dos pacientes e profissionais de saúde. Incorporamos feedback dos usuários para garantir que nosso sistema evolua de acordo com suas necessidades</li>
 </ul>
-Serviços oferecidos:
+Serviços oferecidos:<br>
 <br>
 <ul>
 <li>Consulta Médica Geral</li>
