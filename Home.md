@@ -34,5 +34,5 @@ Virtual Care - Revolucionando o acesso a cuidados médicos, facilitando e aprimo
 <h1>Equipe</h1>
 <ul>
     <li>Carlos Eduardo Rodrigues Pita (509630)</li>
-    <li>João Victor de Oliveira Rodrigues(509975)</li>
+    <li>João Victor de Oliveira Rodrigues (509975)</li>
 </ul>
