@@ -10,7 +10,7 @@
 </ul>
 
 
-<h2>João Victor de Oliveira</h2>
+<h2>João Victor de Oliveira Rodrigues</h2>
 <ul>
 <li>Especialista em Atendimento ao Cliente</li>
 <li>Manter uma comunicação ativa com os clientes e usuários, respondendo a perguntas, fornecendo assistência e resolvendo problemas.</li>
