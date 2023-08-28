@@ -1,5 +1,6 @@
 Nossa visão de negócio é simples, porém ambiciosa: revolucionar a maneira como as pessoas acessam e recebem cuidados médicos. Acreditamos que a tecnologia tem o poder de conectar pacientes e profissionais de saúde de maneira mais eficiente e conveniente, tornando o cuidado médico acessível a todos, onde quer que estejam.
 <br>
+<br>
 Nosso sistema de Consultas Online e Telemedicina é mais do que uma plataforma digital; é um passo à frente na evolução da saúde. Queremos quebrar as barreiras tradicionais que muitas vezes impedem as pessoas de acessarem atendimento médico de qualidade. Ao trazer consultas médicas para o ambiente virtual, permitimos que indivíduos ocupados, pessoas com mobilidade limitada e aqueles em áreas remotas possam obter orientação e cuidados de saúde com facilidade.
 <br>
 Nossa visão se baseia em três pilares:
