@@ -3,8 +3,8 @@ Ator: Paciente
 Descrição: O paciente inicia o processo de agendamento de uma consulta médica online. Ele seleciona a data e horário desejados, escolhe a especialidade médica e o profissional de saúde, se aplicável. O sistema verifica a disponibilidade e confirma o agendamento.
 
 * ### Realizar Consulta Médica Online:
-Ator: Paciente, Médico
-Descrição: O paciente e o médico participam de uma consulta médica online por meio de vídeoconferência. O paciente pode discutir sintomas, fazer perguntas e o médico pode fazer diagnósticos, prescrever tratamentos ou solicitar exames.
+<p>Ator: Paciente, Médico</p>
+<p>Descrição: O paciente e o médico participam de uma consulta médica online por meio de vídeoconferência. O paciente pode discutir sintomas, fazer perguntas e o médico pode fazer diagnósticos, prescrever tratamentos ou solicitar exames.</p>
 
 * ### Acesso a Resultados de Exames:
 Ator: Paciente
