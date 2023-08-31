@@ -1,6 +1,7 @@
 <table>
     <tr>
         <th>Teletriagem</th>
+        <th>Processo de avaliação médica à distância para determinar a urgência e a necessidade de cuidados médicos</th>
     </tr>
     <tr>
         <th>Processo de avaliação médica à distância para determinar a urgência e a necessidade de cuidados médicos</th>
