@@ -4,9 +4,9 @@
         <th>Processo de avaliação médica à distância para determinar a urgência e a necessidade de cuidados médicos</th>
     </tr>
     <tr>
-        <th>Processo de avaliação médica à distância para determinar a urgência e a necessidade de cuidados médicos</th>
+        <th>Anamnese</th>
+        <th>Coleta detalhada de informações sobre a história médica do paciente, sintomas e histórico familiar</th>
     </tr>
-Anamnese: Coleta detalhada de informações sobre a história médica do paciente, sintomas e histórico familiar.</li>
 Interoperabilidade: Capacidade de diferentes sistemas de saúde e plataformas tecnológicas trocarem informações e dados de maneira eficiente.</li>
 Protocolo Clínico: Guia ou conjunto de diretrizes médicas para o diagnóstico e tratamento de condições específicas.</li>
 Validação de Dados: Processo de verificar a precisão e integridade das informações médicas coletadas dos pacientes.</li>
