@@ -1,6 +1,9 @@
 <table>
     <tr>
-        <th>Teletriagem: Processo de avaliação médica à distância para determinar a urgência e a necessidade de cuidados médicos.</th>
+        <th>Teletriagem</th>
+    </tr>
+    <tr>
+        <th>Processo de avaliação médica à distância para determinar a urgência e a necessidade de cuidados médicos</th>
     </tr>
 Anamnese: Coleta detalhada de informações sobre a história médica do paciente, sintomas e histórico familiar.</li>
 Interoperabilidade: Capacidade de diferentes sistemas de saúde e plataformas tecnológicas trocarem informações e dados de maneira eficiente.</li>
