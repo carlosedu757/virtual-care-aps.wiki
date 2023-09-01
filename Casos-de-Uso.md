@@ -1,7 +1,7 @@
 * ### Agendar Consulta Médica Online:
 <p>Ator: Paciente</p>
 <p>Descrição: O paciente inicia o processo de agendamento de uma consulta médica online. Ele seleciona a data e horário desejados, escolhe a especialidade médica e o profissional de saúde, se aplicável. O sistema verifica a disponibilidade e confirma o agendamento.</p>
-<p>Tratamento de Devolução:O sistema verifica a disponibilidade, e então se a data e horário estiverem disponíveis, o sistema confirma o agendamento e envia uma confirmação por e-mail ao paciente. Se a data e horário não estiverem disponíveis, o sistema notifica o paciente e oferece opções alternativas.</p>
+<p>Tratamento de Devolução: O sistema verifica a disponibilidade, e então se a data e horário estiverem disponíveis, o sistema confirma o agendamento e envia uma confirmação por e-mail ao paciente. Se a data e horário não estiverem disponíveis, o sistema notifica o paciente e oferece opções alternativas.</p>
 
 * ### Realizar Consulta Médica Online:
 <p>Ator: Paciente, Médico</p>
