@@ -156,19 +156,19 @@
 <h1>Casos de Uso Informais</h1>
 
 <ul>
- <li>CDU005 - </li> 
+ <li><h3>CDU005 - </h3></li> 
   <ul>
    <li></li>
   </ul>
- <li>CDU006 - </li> 
+ <li><h3>CDU006 - </h3></li> 
   <ul>
    <li></li>
   </ul>
- <li>CDU007 - </li>
+ <li><h3>CDU007 - </h3></li> 
   <ul>
    <li></li>
   </ul> 
- <li>CDU008 - </li> 
+ <li><h3>CDU008 - </h3></li> 
   <ul>
    <li></li>
   </ul>
@@ -177,7 +177,7 @@
 <h1>Casos de Uso Resumidos</h1>
 
 <ul>
- <li>CDU009 - </li> 
+ <li><h3>CDU009 - </h3></li> 
   <ul>
    <li></li>
    <li></li>
@@ -186,7 +186,7 @@
    <li></li>
    <li></li>
   </ul>
- <li>CDU010 - </li> 
+ <li><h3>CDU010 - </h3></li> 
   <ul>
    <li></li>
    <li></li>
@@ -195,7 +195,7 @@
    <li></li>
    <li></li>
   </ul>
- <li>CDU011 - </li>
+ <li><h3>CDU011 - </h3></li> 
   <ul>
    <li></li>
    <li></li>
@@ -204,7 +204,7 @@
    <li></li>
    <li></li>
   </ul> 
- <li>CDU012 - </li> 
+ <li><h3>CDU012 - </h3></li> 
   <ul>
    <li></li>
    <li></li>
