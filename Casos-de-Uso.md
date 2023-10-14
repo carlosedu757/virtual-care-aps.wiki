@@ -1,3 +1,27 @@
+# Casos de Uso Completos
+<ul>
+<li>CDU001 - </li>
+<li>CDU002 - </li>
+<li>CDU003 - </li>
+<li>CDU004 - </li>
+</ul>
+
+# Casos de Uso Informais
+<ul>
+<li>CDU005 - </li>
+<li>CDU006 - </li>
+<li>CDU007 - </li>
+<li>CDU008 - </li>
+</ul>
+
+# Casos de Uso Resumidos
+<ul>
+<li>CDU009 - </li>
+<li>CDU010 - </li>
+<li>CDU011 - </li>
+<li>CDU012 - </li>
+</ul>
+
 * ### Agendar Consulta Médica Online:
 <p>Ator: Paciente</p>
 <p>Descrição: O paciente inicia o processo de agendamento de uma consulta médica online. Ele seleciona a data e horário desejados, escolhe a especialidade médica e o profissional de saúde, se aplicável. O sistema verifica a disponibilidade e confirma o agendamento.</p>
