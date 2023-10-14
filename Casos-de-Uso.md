@@ -1,25 +1,103 @@
-# Casos de Uso Completos
+<h1>Casos de Uso Completos</h1>
 <ul>
-<li>CDU001 - </li>
-<li>CDU002 - </li>
-<li>CDU003 - </li>
-<li>CDU004 - </li>
+ <li>CDU001 - </li> 
+  <ul>
+   <li><b>Pré-Requisito</b>: </li>
+   <li><b>Ator principal</b>: </li>
+   <li><b>Interessados</b>: </li>
+   <li><b>Garantia de sucesso</b>: </li>
+   <li><b>Fluxo Principal</b>: </li>
+   <li><b>Fluxo Alternativo</b>: </li>
+  </ul>
+ <li>CDU002 - </li> 
+  <ul>
+   <li><b>Pré-Requisito</b>: </li>
+   <li><b>Ator principal</b>: </li>
+   <li><b>Interessados</b>: </li>
+   <li><b>Garantia de sucesso</b>: </li>
+   <li><b>Fluxo Principal</b>: </li>
+   <li><b>Fluxo Alternativo</b>: </li>
+  </ul>
+ <li>CDU003 - </li>
+  <ul>
+   <li><b>Pré-Requisito</b>: </li>
+   <li><b>Ator principal</b>: </li>
+   <li><b>Interessados</b>: </li>
+   <li><b>Garantia de sucesso</b>: </li>
+   <li><b>Fluxo Principal</b>: </li>
+   <li><b>Fluxo Alternativo</b>: </li>
+  </ul> 
+ <li>CDU004 - </li> 
+  <ul>
+   <li><b>Pré-Requisito</b>: </li>
+   <li><b>Ator principal</b>: </li>
+   <li><b>Interessados</b>: </li>
+   <li><b>Garantia de sucesso</b>: </li>
+   <li><b>Fluxo Principal</b>: </li>
+   <li><b>Fluxo Alternativo</b>: </li>
+  </ul>
 </ul>
 
-# Casos de Uso Informais
+<h1>Casos de Uso Informais</h1>
+
 <ul>
-<li>CDU005 - </li>
-<li>CDU006 - </li>
-<li>CDU007 - </li>
-<li>CDU008 - </li>
+ <li>CDU005 - </li> 
+  <ul>
+   <li></li>
+  </ul>
+ <li>CDU006 - </li> 
+  <ul>
+   <li></li>
+  </ul>
+ <li>CDU007 - </li>
+  <ul>
+   <li></li>
+  </ul> 
+ <li>CDU008 - </li> 
+  <ul>
+   <li></li>
+  </ul>
 </ul>
 
-# Casos de Uso Resumidos
+<h1>Casos de Uso Resumidos</h1>
+
 <ul>
-<li>CDU009 - </li>
-<li>CDU010 - </li>
-<li>CDU011 - </li>
-<li>CDU012 - </li>
+ <li>CDU009 - </li> 
+  <ul>
+   <li></li>
+   <li></li>
+   <li></li>
+   <li></li>
+   <li></li>
+   <li></li>
+  </ul>
+ <li>CDU010 - </li> 
+  <ul>
+   <li></li>
+   <li></li>
+   <li></li>
+   <li></li>
+   <li></li>
+   <li></li>
+  </ul>
+ <li>CDU011 - </li>
+  <ul>
+   <li></li>
+   <li></li>
+   <li></li>
+   <li></li>
+   <li></li>
+   <li></li>
+  </ul> 
+ <li>CDU012 - </li> 
+  <ul>
+   <li></li>
+   <li></li>
+   <li></li>
+   <li></li>
+   <li></li>
+   <li></li>
+  </ul>
 </ul>
 
 * ### Agendar Consulta Médica Online:
@@ -46,3 +124,7 @@
 <p>Ator: Paciente</p>
 <p>Descrição: O paciente pode agendar consultas online com especialistas em áreas como cardiologia, dermatologia, ginecologia, entre outras. Ele escolhe a especialidade desejada e agenda a consulta com um especialista.</p>
 <p>Tratamento de Devolução: O sistema apresenta uma lista de especialistas disponíveis nessa especialidade. O paciente escolhe um especialista e agenda a consulta. O sistema confirma o agendamento e envia uma confirmação por e-mail ao paciente.</p>
+***
+
+***
+1. 1. 1. > > 1. * 
