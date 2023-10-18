@@ -160,7 +160,7 @@
   <ul>
    <li></li>
   </ul>
- <li><h3>CDU002 -Participar de Consulta Médica de Dermatologia Online</h3></li> 
+ <li><h3>CDU002 - Participar de Consulta Médica de Dermatologia Online</h3></li> 
   <ul>
    <li></li>
   </ul>
@@ -178,39 +178,12 @@
 
 <ul>
  <li><h3>CDU001 - Agendar Consulta com Especialista</li> 
-  <ul>
-   <li></li>
-   <li></li>
-   <li></li>
-   <li></li>
-   <li></li>
-   <li></li>
-  </ul>
+O paciente escolhe um especialista médico disponível na plataforma e seleciona data e hora desejados da consulta. O sistema confirma a disponibilidade para o horário desejado e a consulta é confirmada pro paciente por e-mail.
+
  <li><h3>CDU002 - Participar de Consulta Médica de Dermatologia Online</h3></li> 
-  <ul>
-   <li></li>
-   <li></li>
-   <li></li>
-   <li></li>
-   <li></li>
-   <li></li>
-  </ul>
+
  <li><h3>CDU003 - Acesso a Resultados de Exames de Sangue</li> 
-  <ul>
-   <li></li>
-   <li></li>
-   <li></li>
-   <li></li>
-   <li></li>
-   <li></li>
-  </ul> 
+
  <li><h3>CDU004 - Solicitar Prescrição Médica Eletrônica para Medicamento</h3></li> 
-  <ul>
-   <li></li>
-   <li></li>
-   <li></li>
-   <li></li>
-   <li></li>
-   <li></li>
-  </ul>
+
 </ul>
