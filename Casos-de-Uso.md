@@ -181,9 +181,9 @@
 O paciente escolhe um especialista médico disponível na plataforma e seleciona data e hora desejados da consulta. O sistema confirma a disponibilidade para o horário desejado e a consulta é confirmada pro paciente por e-mail.
 
  <li><h3>CDU002 - Participar de Consulta Médica de Dermatologia Online</h3></li> 
-
+O paciente entra na videoconferência que estava agendada com o especialista em dermatologia, é feita a consulta e posteriormente é registrado os dados da videoconferência e suas respectivas prescrições médicas indicadas por o profissional  
  <li><h3>CDU003 - Acesso a Resultados de Exames de Sangue</li> 
-
+O paciente visualiza os dados e resultados do seu respectivo exame de sangue na plataforma, podendo também fazer o download dos mesmos
  <li><h3>CDU004 - Solicitar Prescrição Médica Eletrônica para Medicamento</h3></li> 
-
+O paciente solicita a prescrição de determinado medicamento, após isso a solicitação é encaminhada para o médico especialista, e com base no histórico do médico do paciente, a solicitação de prescrição é liberada ou não. Sendo liberada, o paciente tem acesso á prescrição médica, podendo fazer o download da mesma
 </ul>
