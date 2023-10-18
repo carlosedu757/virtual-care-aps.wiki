@@ -162,15 +162,15 @@
   </ul>
  <li><h3>CDU002 - Participar de Consulta Médica de Dermatologia Online</h3></li> 
   <ul>
-   <li></li>
+   <li>Paciente e médico se conectam por meio da plataforma de vídeoconferência para uma consulta de dermatologia online. Durante a consulta, eles discutem problemas de pele, tratamentos e tópicos relacionados à dermatologia. O médico pode prescrever tratamentos e fazer anotações. Após a consulta, as informações são registradas no histórico médico do paciente.</li>
   </ul>
  <li><h3>CDU003 - Acesso a Resultados de Exames de Sangue </h3></li> 
   <ul>
-   <li></li>
+   <li>O paciente acessa os resultados de seus exames de sangue por meio do sistema. Após a autenticação bem-sucedida, o sistema exibe os resultados e permite que o paciente visualize e faça o download dos mesmos.</li>
   </ul> 
  <li><h3>CDU004 - Solicitar Prescrição Médica Eletrônica para Medicamento<h3></li> 
   <ul>
-   <li></li>
+   <li>O paciente envia uma solicitação de prescrição médica eletrônica para um medicamento específico por meio do sistema. O sistema encaminha a solicitação ao médico, que avalia o pedido considerando o histórico médico do paciente. Após a avaliação, o médico aprova a prescrição eletrônica, que fica disponível para o paciente acessar e imprimir.</li>
   </ul>
 </ul>
 
