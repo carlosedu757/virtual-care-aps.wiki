@@ -158,7 +158,7 @@
 <ul>
  <li><h3>CDU001 - Agendar Consulta com Especialista</h3></li> 
   <ul>
-   <li></li>
+   <li>O paciente inicia o processo de agendamento de uma consulta médica com um cardiologista por meio da plataforma online. O sistema verifica a disponibilidade do especialista e, se a data e horário desejados estiverem disponíveis, o agendamento é confirmado e o paciente recebe uma confirmação por e-mail. Em caso de indisponibilidade, o sistema oferece opções alternativas de data e horário.</li>
   </ul>
  <li><h3>CDU002 - Participar de Consulta Médica de Dermatologia Online</h3></li> 
   <ul>
