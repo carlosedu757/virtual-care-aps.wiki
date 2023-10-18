@@ -178,7 +178,7 @@
 <h1>Casos de Uso Resumidos</h1>
 
 <ul>
- <li><h3>CDU009 - </h3></li> 
+ <li><h3>CDU009 - Agendar Consulta com Especialista</li> 
   <ul>
    <li></li>
    <li></li>
@@ -187,7 +187,7 @@
    <li></li>
    <li></li>
   </ul>
- <li><h3>CDU010 - </h3></li> 
+ <li><h3>CDU010 - Participar de Consulta Médica de Dermatologia Online</h3></li> 
   <ul>
    <li></li>
    <li></li>
@@ -196,7 +196,7 @@
    <li></li>
    <li></li>
   </ul>
- <li><h3>CDU011 - </h3></li> 
+ <li><h3>CDU011 - Acesso a Resultados de Exames de Sangue</li> 
   <ul>
    <li></li>
    <li></li>
