@@ -156,20 +156,19 @@
 <h1>Casos de Uso Informais</h1>
 
 <ul>
- <li><h3>CDU005 - Segunda Opinião Médica</h3></li> 
+ <li><h3>CDU001 - Agendar Consulta com Especialista</h3></li> 
   <ul>
-   <li>Este caso de uso permite ao paciente buscar uma segunda opinião médica sobre um diagnóstico ou plano de tratamento existente. O paciente inicia o processo enviando informações relevantes, como relatórios médicos, histórico de tratamento e detalhes sobre a condição. O sistema encaminha essas informações para um especialista médico adequado para avaliação. O especialista revisa as informações e fornece uma avaliação detalhada, incluindo uma segunda opinião sobre o diagnóstico, tratamento e possíveis alternativas. A avaliação do especialista é enviada de volta ao paciente por meio do sistema. O paciente tem a oportunidade de discutir a segunda opinião com seu médico atual e tomar decisões informadas sobre seu tratamento. Esse caso de uso oferece ao paciente a tranquilidade de procurar aconselhamento 
- dicional quando necessário e ajuda a tomar decisões informadas sobre sua saúde.</li>
+   <li></li>
   </ul>
- <li><h3>CDU006 - Acesso a Recursos Educacionais em Saúde</h3></li> 
+ <li><h3>CDU002 -Participar de Consulta Médica de Dermatologia Online</h3></li> 
   <ul>
-   <li>O sistema oferece uma seção dedicada a recursos educacionais em saúde, projetada para informar e educar o paciente sobre uma variedade de tópicos relacionados à saúde e ao bem-estar. Os recursos incluem artigos escritos por profissionais de saúde, vídeos explicativos, infográficos e documentos informativos. Os tópicos abordados nos recursos podem variar desde prevenção de doenças, hábitos alimentares saudáveis, exercícios, dicas de sono, até informações sobre condições médicas específicas. O paciente pode explorar livremente os recursos, escolher tópicos de interesse e acessar informações confiáveis e baseadas em evidências para melhorar sua compreensão da saúde e do autocuidado. A seção de recursos educacionais visa capacitar o paciente a tomar decisões informadas sobre sua saúde e promover um estilo de vida saudável.</li>
+   <li></li>
   </ul>
- <li><h3>CDU007 - </h3></li> 
+ <li><h3>CDU003 - Acesso a Resultados de Exames de Sangue </h3></li> 
   <ul>
    <li></li>
   </ul> 
- <li><h3>CDU008 - </h3></li> 
+ <li><h3>CDU004 - Solicitar Prescrição Médica Eletrônica para Medicamento<h3></li> 
   <ul>
    <li></li>
   </ul>
@@ -178,7 +177,7 @@
 <h1>Casos de Uso Resumidos</h1>
 
 <ul>
- <li><h3>CDU009 - Agendar Consulta com Especialista</li> 
+ <li><h3>CDU001 - Agendar Consulta com Especialista</li> 
   <ul>
    <li></li>
    <li></li>
@@ -187,7 +186,7 @@
    <li></li>
    <li></li>
   </ul>
- <li><h3>CDU010 - Participar de Consulta Médica de Dermatologia Online</h3></li> 
+ <li><h3>CDU002 - Participar de Consulta Médica de Dermatologia Online</h3></li> 
   <ul>
    <li></li>
    <li></li>
@@ -196,7 +195,7 @@
    <li></li>
    <li></li>
   </ul>
- <li><h3>CDU011 - Acesso a Resultados de Exames de Sangue</li> 
+ <li><h3>CDU003 - Acesso a Resultados de Exames de Sangue</li> 
   <ul>
    <li></li>
    <li></li>
@@ -205,7 +204,7 @@
    <li></li>
    <li></li>
   </ul> 
- <li><h3>CDU012 - CDU004 - Solicitar Prescrição Médica Eletrônica para Medicamento </h3></li> 
+ <li><h3>CDU004 - Solicitar Prescrição Médica Eletrônica para Medicamento</h3></li> 
   <ul>
    <li></li>
    <li></li>
