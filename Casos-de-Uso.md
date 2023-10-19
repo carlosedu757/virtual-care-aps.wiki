@@ -158,19 +158,19 @@
 <ul>
  <li><h3>CDU001 - Agendar Consulta com Especialista</h3></li> 
   <ul>
-   <li>O paciente abre uma lista de especialidades médicas, clica na especialidade que ele deseja agendar a consulta, insere a data que deseja agendar a consulta no calendário. O sistema verifica a disponibilidade do especialista e, se a data e horário desejados estiverem disponíveis, o agendamento é confirmado e o paciente recebe uma confirmação por e-mail. Em caso de indisponibilidade, o sistema oferece opções alternativas de data e horário.</li>
+   <li>O paciente abre uma lista de especialidades médicas, clica na especialidade que ele deseja agendar a consulta, insere a data e hora que deseja agendar a consulta no calendário. O sistema verifica a disponibilidade do especialista e, se a data e horário desejados estiverem disponíveis no calendário do médico e o médico confirmar a consulta agendada, o agendamento é confirmado e o paciente recebe uma confirmação por e-mail, juntamente com o link da videoconferência. Em caso de indisponibilidade, o sistema oferece opções alternativas de data e horário, de acordo com a disponibilidade do calendário do médico que o paciente queira se consultar.</li>
   </ul>
  <li><h3>CDU002 - Participar de Consulta Médica de Dermatologia Online</h3></li> 
   <ul>
-   <li>Paciente e médico se conectam por meio da plataforma de vídeoconferência para uma consulta de dermatologia online. Durante a consulta, eles discutem problemas de pele, tratamentos e tópicos relacionados à dermatologia. O médico pode prescrever tratamentos e fazer anotações. Após a consulta, as informações são registradas no histórico médico do paciente.</li>
+   <li>O Paciente e o médico acessam o link enviado por o e-mail da videoconferência e se conectam por meio da plataforma de chamadas do próprio sistema para uma consulta de dermatologia online. Durante a consulta, eles discutem problemas de pele, tratamentos e tópicos relacionados à dermatologia, além da avaliação do paciente e seu histórico médico. Após isso, o médico pode fazer prescrições médicas, prescrever tratamentos e fazer anotações. E então, ao fim da consulta, as informações são registradas no histórico médico do paciente, e o mesmo poderá visualizar e posteriormente fazer o download desses dados</li>
   </ul>
  <li><h3>CDU003 - Acesso a Resultados de Exames de Sangue </h3></li> 
   <ul>
-   <li>O paciente acessa os resultados de seus exames de sangue por meio do sistema. Após a autenticação bem-sucedida, o sistema exibe os resultados e permite que o paciente visualize e faça o download dos mesmos.</li>
+   <li>O paciente acessa a plataforma e na guia de exames poderá acessar os resultados dos exames de sangue. Após a autenticação bem-sucedida, o sistema exibe os resultados e permite que o paciente visualize e faça o download dos mesmos.</li>
   </ul> 
  <li><h3>CDU004 - Solicitar Prescrição Médica Eletrônica para Medicamento<h3></li> 
   <ul>
-   <li>O paciente envia uma solicitação de prescrição médica eletrônica para um medicamento específico por meio do sistema. O sistema encaminha a solicitação ao médico, que avalia o pedido considerando o histórico médico do paciente. Após a avaliação, o médico aprova a prescrição eletrônica, que fica disponível para o paciente acessar e imprimir.</li>
+   <li>O paciente envia uma solicitação de prescrição médica eletrônica para um medicamento específico por meio do sistema. O sistema encaminha a solicitação ao médico, que avalia o pedido considerando o histórico médico do paciente. Após a avaliação, o médico aprova a prescrição eletrônica, que fica disponível para o paciente acessar e fazer o download.</li>
   </ul>
 </ul>
 
