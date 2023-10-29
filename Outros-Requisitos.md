@@ -51,3 +51,9 @@
         <td></td>
     </tr>
 </table>
+
+<h1>Glossário</h1>
+
+<a href='www.google.com'><h1>Visão</h1></a>
+
+<h1>Regras de domínio</h1>
