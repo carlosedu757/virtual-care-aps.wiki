@@ -52,7 +52,7 @@
     </tr>
 </table>
 
-[<h1>Glossário</h1>](https://github.com/carlosedu757/virtual-care-aps/wiki/Gloss%C3%A1rio)
+[Glossário](https://github.com/carlosedu757/virtual-care-aps/wiki/Gloss%C3%A1rio)
 
 <h1>Visão</h1>
 
