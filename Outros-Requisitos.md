@@ -18,37 +18,37 @@
     <tr>
         <td>Usabilidade</td>
         <td></td>
-        <td></td>
+        <td>Design Responsivo e Navegação Intuitiva</td>
     </tr>
     <tr>
         <td>Confiabilidade</td>
         <td></td>
-        <td></td>
+        <td>Segurança de Dados e Privacidade do Paciente</td>
     </tr>
     <tr>
         <td>Manutenabilidade</td>
         <td></td>
-        <td></td>
+        <td>Documentação Clara e Atualizada do Sistema</td>
     </tr>
     <tr>
         <td>Restrições de Implementação</td>
         <td></td>
-        <td></td>
+        <td>Java, para prover portabilidade</td>
     </tr>
     <tr>
         <td>Componentes comprados</td>
         <td></td>
-        <td></td>
+        <td>Serviços de Hospedagem na Nuvem</td>
     </tr>
     <tr>
         <td>Componentes Livres</td>
         <td></td>
-        <td></td>
+        <td>Ferramentas de criptografia de código aberto, como OpenSSL</td>
     </tr>
     <tr>
         <td>Regras de Negócio</td>
         <td>São próprias da aplicação</td>
-        <td></td>
+        <td>Prazo de Entrega de Resultados de Exames</td>
     </tr>
 </table>
 
