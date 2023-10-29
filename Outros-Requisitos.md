@@ -13,7 +13,7 @@
     <tr>
         <td>Funcionalidade</td>
         <td>Comum a muitos casos de uso</td>
-        <td></td>
+        <td>Agendamento de Consultas Online</td>
     </tr>
     <tr>
         <td>Usabilidade</td>
