@@ -52,8 +52,8 @@
     </tr>
 </table>
 
-<h1>Glossário</h1>
+[<h1>Glossário</h1>](https://github.com/carlosedu757/virtual-care-aps/wiki/Gloss%C3%A1rio)
 
-<a href='www.google.com'><h1>Visão</h1></a>
+<h1>Visão</h1>
 
 <h1>Regras de domínio</h1>
