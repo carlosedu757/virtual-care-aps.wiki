@@ -53,7 +53,10 @@
 </table>
 
 [Glossário](https://github.com/carlosedu757/virtual-care-aps/wiki/Gloss%C3%A1rio)
+ - Clique logo acima para acessar o <b>Glossário</b> do projeto.
 
-<h1>Visão</h1>
+[Visão](https://github.com/carlosedu757/virtual-care-aps/wiki/Vis%C3%A3o-de-Neg%C3%B3cio)
+ - Clique logo acima para acessar a <b>Visão de Negócio</b> do projeto.
 
-<h1>Regras de domínio</h1>
+[Regras de Domínio](https://github.com/carlosedu757/virtual-care-aps/wiki/Regras-de-Dom%C3%ADnio)
+ - Clique logo acima para acessar as <b>Regras de Domínio</b> do projeto.
