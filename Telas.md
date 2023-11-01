@@ -11,8 +11,3 @@ SELECIONAR DATA E HORÁRIO
 CONSULTA POR VÍDEO
 
 <img src="https://github.com/carlosedu757/virtual-care-aps/blob/main/images/.png">
-
-
-CHAT APÓS OU DURANTE CONSULTA PARA DÚVIDAS OU ALGO DO TIPO
-
-<img src="https://github.com/carlosedu757/virtual-care-aps/blob/main/images/.png">
