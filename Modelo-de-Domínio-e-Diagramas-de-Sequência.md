@@ -1,6 +1,6 @@
 <h1>Lista de categorias</h1>
 
-    <table border="1">
+    <table>
         <caption>Minha Tabela</caption>
         <tr>
             <th>Coluna 1</th>
