@@ -28,11 +28,14 @@
 <ul>
   <li>
     <h3>CDU001 - Agendar Consulta</h3>
+    <img src="https://github.com/carlosedu757/virtual-care-aps/blob/main/images/sequencediagram001.png">
   </li>
   <li>
     <h3>CDU002 - Participar de Consulta Médica</h3>
+    <img src="https://github.com/carlosedu757/virtual-care-aps/blob/main/images/sequencediagram002.png">
   </li>
   <li>
     <h3>CDU003 - Acesso a Resultados de Exames</h3>
+    <img src="https://github.com/carlosedu757/virtual-care-aps/blob/main/images/sequencediagram003.png">
   </li>
 </ul>
