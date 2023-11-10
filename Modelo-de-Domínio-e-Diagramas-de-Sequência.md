@@ -24,3 +24,15 @@
 </table>
 
 <h1>Diagramas de Sequência</h1>
+
+<ul>
+  <li>
+    <h3>CDU001 - Agendar Consulta</h3>
+  </li>
+  <li>
+    <h3>CDU002 - Participar de Consulta Médica</h3>
+  </li>
+  <li>
+    <h3>CDU003 - Acesso a Resultados de Exames de Sangue</h3>
+  </li>
+</ul>
