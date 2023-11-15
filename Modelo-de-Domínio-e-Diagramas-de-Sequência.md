@@ -2,6 +2,10 @@
 
 <img src="https://github.com/carlosedu757/virtual-care-aps/blob/main/images/imagem_2023-11-15_165616174.png">
 
+<h1>Modelo de Domínio</h1>
+<img src="https://github.com/carlosedu757/virtual-care-aps/blob/main/images/imagem_2023-11-15_172146049.png">
+
+
 <h1>Diagramas de Sequência</h1>
 
 <ul>
