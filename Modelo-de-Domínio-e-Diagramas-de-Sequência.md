@@ -2,9 +2,10 @@
 
 <img src="https://github.com/carlosedu757/virtual-care-aps/blob/main/images/imagem_2023-11-15_165616174.png">
 
+<h2>Classes de domínio candidatas</h2>
+
 <h1>Modelo de Domínio</h1>
 <img src="https://github.com/carlosedu757/virtual-care-aps/blob/main/images/imagem_2023-11-15_172711203.png">
-
 
 <h1>Diagramas de Sequência</h1>
 
