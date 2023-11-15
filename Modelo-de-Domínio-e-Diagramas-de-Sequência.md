@@ -1,6 +1,6 @@
 <h1>Lista de categorias</h1>
 
-<img src="images/imagem_2023-11-15_165616174.png">
+<img src="https://github.com/carlosedu757/virtual-care-aps/blob/main/images/imagem_2023-11-15_165616174.png">
 
 <h1>Diagramas de Sequência</h1>
 
