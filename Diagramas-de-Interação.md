@@ -2,6 +2,7 @@
 
 <ul>
   <li><h2>Agendar consulta com especialista - CDU001 </h2></li>
-  <li>segundo item</li>
-  <li>terceiro item</li>
+  <li><h2>Participar de consulta médica de dermatologia online - CDU002</h2></li>
+  <li><h2>Acesso a resultados de exames de sangue - CDU003</h2></li>
+  <li><h2>Solicitar prescrição médica eletrônica para medicamento - CDU004</h2></li>
 </ul>
