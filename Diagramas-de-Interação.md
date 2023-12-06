@@ -8,4 +8,5 @@
   <li><h2>Acesso a resultados de exames de sangue - CDU003</h2></li>
 <img src="https://github.com/carlosedu757/virtual-care-aps/blob/main/images/CDU0003.png"/>
   <li><h2>Solicitar prescrição médica eletrônica para medicamento - CDU004</h2></li>
+<img src="https://github.com/carlosedu757/virtual-care-aps/blob/main/images/CDU0004.png"/>
 </ul>
